@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sidebar-bg: #0f172a;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  @apply bg-white text-gray-900 dark:bg-gray-950 dark:text-gray-100;
+}
+
+.prose :where(h1,h2,h3,h4,h5,h6){
+  @apply font-semibold text-gray-900 dark:text-gray-100;
+}
+
+.quill .ql-container {
+  font-size: 1rem;
+}
+
+.quill .ql-editor {
+  min-height: 400px;
+}
